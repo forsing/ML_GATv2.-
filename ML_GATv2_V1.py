@@ -3971,9 +3971,9 @@ def main():
 
 
     FILES = (
-        Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-        Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-        Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+        Path("/data/loto7_4736_k99.csv"),
+        Path("/data/loto7_4736_k99_loto_2990.csv"),
+        Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
     )
 
 
@@ -4074,17 +4074,17 @@ Dynamic Graph Attention | Multi-Head Message Passing
 loto7_4736_k99.csv
 VALIDACIJA | NLL 16.54868519
 TEST       | NLL 16.54837675
-NEXT       | 06 08 15 17 20 35 39
+NEXT       | 06 x 15 y 20 z 39
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | NLL 16.54602208
 TEST       | NLL 16.55283043
-NEXT       | 02 09 12 17 24 25 26
+NEXT       | 02 x 12 y 24 z 26
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | NLL 16.54872631
 TEST       | NLL 16.54854089
-NEXT       | 01 04 08 09 13 19 34
+NEXT       | 01 x 08 y 13 z 34
 
 ==================================================================
 """
